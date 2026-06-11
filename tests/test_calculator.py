@@ -1,3 +1,9 @@
+import sys
+import os
+
+# Python'a ana proje klasörünün yerini gösteriyoruz
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
 from src.calculator import add
 
 def test_add():
